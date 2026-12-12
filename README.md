@@ -560,3 +560,5 @@ The files in this repository are under the MIT License. See [LICENSE](LICENSE).
 - make.fun on GitHub: [github.com/makedotfun](https://github.com/makedotfun)
 - Security: [security@make.fun](mailto:security@make.fun)
 - Press: [press@make.fun](mailto:press@make.fun)
+- Privacy policy: [make.fun/privacy-policy](https://make.fun/privacy-policy)
+- Support: [make.fun's Discord](https://discord.gg/makefun)
