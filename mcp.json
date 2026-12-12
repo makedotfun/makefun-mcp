@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "makefun": {
+      "type": "streamable-http",
+      "url": "https://make.fun/mcp"
+    }
+  }
+}

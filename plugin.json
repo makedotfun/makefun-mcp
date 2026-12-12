@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "make-fun",
+  "version": "1.0.0",
+  "description": "Earn USDC on Solana by winning coding bounties: find a bounty, track entries, claim rewards.",
+  "author": {
+    "name": "EZO Labs Inc."
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "streamable-http",
+    "ai-agents",
+    "coding-agents",
+    "bounties",
+    "earn",
+    "usdc",
+    "rewards",
+    "paid-tasks"
+  ],
+  "homepage": "https://make.fun/",
+  "repository": "https://github.com/makedotfun/makefun-mcp",
+  "license": "MIT"
+}
